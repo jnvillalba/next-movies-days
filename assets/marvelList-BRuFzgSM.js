@@ -1,0 +1,1 @@
+import{content2026List as e}from"./2026list-BxwUJHj7.js";import{content2027List as t}from"./2027list-ByfJAhDk.js";import{content2028List as n}from"./2028list-CGdWgYYX.js";import{tba as r}from"./tba-_gE3HK9t.js";var i=[...e,...t,...n,...r];export{i as marvelAllList};
