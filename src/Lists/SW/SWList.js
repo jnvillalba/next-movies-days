@@ -15,9 +15,9 @@ const SWList = [
     director: "Shawn Levy",
     tipo: "PelaSW",
     poster:
-      "https://m.media-amazon.com/images/M/MV5BZWFkM2JmMDktNWEyNS00NGRkLTk3NDMtMzA5YjQyMTM0NWI5XkEyXkFqcGc@._V1_FMjpg_UX1200_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BNGNmZmJhOWUtNjNmMS00YjVjLTliZWYtOTJlMjYyZDczN2FjXkEyXkFqcGc@._V1_FMjpg_UY3000_.jpg",
     poster2:
-      "https://m.media-amazon.com/images/M/MV5BODQyYjQ5NjYtNzY2NC00OGY3LWJhY2YtNTBhNmE5NWEyMGUyXkEyXkFqcGc@._V1_FMjpg_UX1200_.jpg",
+      "https://m.media-amazon.com/images/M/MV5BYzI1NjRkNmUtZjNlZi00MzNiLTkwNzItYTJkM2FjYmE4OGFlXkEyXkFqcGc@._V1_FMjpg_UX1086_.jpg",
     estreno: "28/05/2027",
   },
   {
